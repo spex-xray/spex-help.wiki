@@ -1,3 +1,6 @@
+We are working towards improving SPEX by adding more features and flexibility.  
+Your comments, suggestions, and contributions are welcome.  
+
 **New models**
 
 * _Updated reflection model_  
