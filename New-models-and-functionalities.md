@@ -13,7 +13,7 @@ What it is: spherically symmetric 3D models with some parametrized dependence of
 
 * _Xride – ISM absorption (dust+gas)_  
 Priority: medium/high  
-What: We currently have an interstellar dust absorption model in Spex (‘amol’). Aim to update this using recent lab measurements. ‘Level 0’: basic model with little flexibility; purpose: account for ISM absorption when studying other sources (AGN/XRB); intended to be available for both Spex/Xspec. ‘Higher level’:  more flexibility, can be used to study dust size distribution and chemical composition (intended for Spex only).
+What it is: We currently have an interstellar dust absorption model in Spex (‘amol’). Aim to update this using recent lab measurements. ‘Level 0’: basic model with little flexibility; purpose: account for ISM absorption when studying other sources (AGN/XRB); intended to be available for both Spex/Xspec. ‘Higher level’:  more flexibility, can be used to study dust size distribution and chemical composition (intended for Spex only).
 
 * _Transition from optically thick to optically thin zones of broad line region_  
 Priority: medium(?)  
