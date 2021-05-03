@@ -5,7 +5,7 @@ Your comments, suggestions, and contributions are welcome.
 
 * _Updated reflection model_  
 Priority: high  
-What it is: We need a reliable quasi-continuum model (including relativistic blurring / Compton scattering) against which we can study any high-resolution intervening features with XRISM/X-IFU. In principle, relxill can be plugged in as a “user” model but its spectral resolution is too poor, and the implementation as “user” model is not optimal. Should we “make” relxill for Spex using the same ingredients (in consultation with J. Garcia?). Or shall we come up with our “own product”? 
+What it is: We need a reliable quasi-continuum model (including relativistic blurring / Compton scattering) against which we can study any high-resolution intervening features with XRISM/X-IFU. In principle, relxill can be plugged in as a “user” model but its spectral resolution is too poor, and the implementation as “user” model is not optimal. Should we “make” relxill for Spex using the same ingredients? Or shall we come up with our “own product”? 
 
 * _3D projection models (supernova / cluster)_  
 Priority: high/medium  
@@ -41,13 +41,13 @@ What it is: A way to account for radiative transfer effects using Monte Carlo si
 
 * _Broad-band emission from disk corona (beyond X-rays)_  
 Priority: low  
-What it is: flux at other wavelengths (optical/UV) is important for determining the input to/outcome of the pion model. Broad-band emission models exist in literature (e.g. by Chris Done) and could be implemented into Spex.
+What it is: flux at other wavelengths (optical/UV) is important for determining the input to/outcome of the pion model. Broad-band emission models exist in literature and could be implemented into Spex.
 
 **New functionalities**
 
 * _Include uncertainties of atomic models_  
 Priority: high  
-What: An analytic approximation exists for the flux uncertainty of a certain line as a function of its intensity (paper submitted by Liyi). It is very important that this simple approximation is included in Spex and usable before the XRISM launch. Ultimately we would like to improve on this by consulting with theory/literature but it is likely that this first approach already meets most “XRISM-era” needs.
+What: An analytic approximation exists for the flux uncertainty of a certain line as a function of its intensity (Gu et al., submitted). It is very important that this simple approximation is included in Spex and usable before the XRISM launch. Ultimately we would like to improve on this by consulting with theory/literature but it is likely that this first approach already meets most “XRISM-era” needs.
 
 * _Modern statistical methods_  
 Priority: low in the short term, high in the long term  
